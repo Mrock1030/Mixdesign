@@ -1,7 +1,6 @@
 #
 # FUNCIONES DEL PROGRAMA
 #
-
 #salduo de bienvenida
 def welcome():
     print("\t\t Bienvenido al Diseñador de Mezcla de Hormigon \t\t")
@@ -38,16 +37,6 @@ def menu_unidades():
     elif menu_unidades == 6:
         return "kg/cm2"
 
-
-#funcion de resistencia a la compresion
-def resitence_of_fc(fc):
-    if fc < 210:
-        fc += 70
-    elif fc >=210 and fc <= 350:
-        fc += 84
-    elif fc > 350:
-        fc = (1.1*fc)+50
-    return fc
 
 #esta funcion revisa que unidad este dentro del dict
 #y si esta toma la posicion de esas variables en el dict

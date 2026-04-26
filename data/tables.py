@@ -1,10 +1,3 @@
-####Datos del programa###
-
-
-#diccinario de unidades
-dict_unit = { "M":10e6,"K":1000,"D":10,"pa":1.0197e-5,"psi":0.070307,"kg/cm2":1
-}
-
 #asentaminetos
 settlement = {
     "Zapatas y muros de cimentacion reforzado":{ 
@@ -35,11 +28,8 @@ settlement = {
     "Concreto masivo":{ 
         "Maximo":75,
         "Minimi":25        
-    },
-
-    
+    }, 
 }
-
 compressive_strength = {
     450:{
         "concreto sin aire incluido":0.38,
@@ -70,8 +60,6 @@ compressive_strength = {
         "concreto con aire incluido":0.72
         },    
 }
-
-
 #tabla del contenido de aire y contenido de agua 
 #esta es sin aire incluido
 slumps_without_air = {
@@ -181,8 +169,7 @@ slumps_with_air = {
             },  
     }
 }
-
-#tabla modulo de finura
+#Tabla modulo de finura
 nominal_maximum_size={
     9.5:{
         2.40:0.50,
@@ -223,5 +210,4 @@ nominal_maximum_size={
         2.40:0.87,
         2.60:0.85,
         2.80:0.83,
-        3:0.81},  
-}
+        3:0.81},}
