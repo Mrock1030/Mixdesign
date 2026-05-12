@@ -8,7 +8,8 @@ def clean_screan():
     print("\n" *80)
     
 def sleep():
+    clean_screan()
     print("Cargando datos..")
     print("Espere...")
-    clean_screan()
     time.sleep(2)
+    clean_screan()
