@@ -1,0 +1,8 @@
+{
+  "Zapatas y muros de cimentación reforzados":        { "max": 75, "min": 25 },
+  "Zapatas, cajones y muros de subestructuras sin refuerzo": { "max": 75, "min": 25 },
+  "Vigas y muros reforzados":                          { "max": 100, "min": 25 },
+  "Columnas de edificios":                             { "max": 100, "min": 25 },
+  "Pavimentos y losas":                                { "max": 75, "min": 25 },
+  "Concreto masivo":                                   { "max": 75, "min": 25 }
+}

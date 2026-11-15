@@ -1,0 +1,9 @@
+{
+  "450": { "sin_aire": 0.38, "con_aire": 0.31 },
+  "400": { "sin_aire": 0.43, "con_aire": 0.34 },
+  "350": { "sin_aire": 0.48, "con_aire": 0.40 },
+  "300": { "sin_aire": 0.55, "con_aire": 0.46 },
+  "250": { "sin_aire": 0.62, "con_aire": 0.53 },
+  "200": { "sin_aire": 0.70, "con_aire": 0.61 },
+  "150": { "sin_aire": 0.80, "con_aire": 0.72 }
+}
